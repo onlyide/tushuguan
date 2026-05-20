@@ -1,0 +1,14 @@
+import http from "@/http";
+//列表查询参数类型
+export type SelectSeatParm = {
+    currentPage:number;
+    pageSize:number;
+    status:string;
+    useStatus:string;
+    stuName:string;
+    total?:number;
+}
+//列表
+export const getListApi = (parm:SelectSeatParm)=>{
+    return http.get("/api/selectSeat/getList",parm)
+}

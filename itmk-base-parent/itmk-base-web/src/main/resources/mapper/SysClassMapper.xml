@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.itmk.web.sys_class.mapper.SysClassMapper">
+    <select id="getList" resultType="com.itmk.web.sys_class.entity.SysClass">
+        select c.* ,m.major_name from sys_class as c
+        inner join sys_major as m on m.major_id = c.major_id
+        where 1=1
+        <if test="className != null and className != ''">
+            and c.class_name like concat('%', #{className}, '%')
+        </if>
+        <if test="majorId !='' and majorId != null">
+            and c.major_id = #{majorId}
+        </if>
+        <if test="years !='' and years != null">
+            and c.years = #{years}
+        </if>
+        order by c.order_num desc
+    </select>
+</mapper>

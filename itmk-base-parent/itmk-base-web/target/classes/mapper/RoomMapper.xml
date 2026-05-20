@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.itmk.web.room.mapper.RoomMapper">
+    <select id="getList" resultType="com.itmk.web.room.entity.Room">
+        select rm.*,rg.category_name,rf.floor_name from room as rm
+        inner join room_category as rg on rg.category_id = rm.category_id
+        inner join room_floor as rf on rf.floor_id = rm.floor_id
+        where 1=1
+        <if test="roomName != null and roomName != ''">
+            and rm.room_name like concat('%', #{roomName}, '%')
+        </if>
+        <if test="categoryId !='' and categoryId != null">
+            and rm.category_id = #{categoryId}
+        </if>
+        order by rm.order_num desc
+    </select>
+    <select id="getIndexList" resultType="com.itmk.web.room.entity.Room">
+    select t.*,(t.num_x*t.num_y)-count(ss.select_id) as has_total from (
+        select rm.*,rg.category_name,rf.floor_name from room as rm
+        inner join room_category as rg on rg.category_id = rm.category_id
+        inner join room_floor as rf on rf.floor_id = rm.floor_id
+        where 1=1
+        <if test="categoryId !='' and categoryId != null">
+            and rm.category_id = #{categoryId}
+        </if>
+    )t
+    left join select_seat as ss on ss.room_id = t.room_id and ss.use_status = '1'
+    group by t.room_id
+    order by t.order_num desc
+    </select>
+</mapper>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.itmk.web.select_seat.mapper.SelectSeatMapper">
+    <select id="getList" resultType="com.itmk.web.select_seat.entity.SelectSeat">
+        select ss.*,st.stu_name,st.phone from select_seat as ss
+        inner join sys_student as st on st.stu_id = ss.stu_id
+        where 1=1
+        and (ss.deleted = 0 or ss.deleted is null)
+        <if test="parm.status != null and parm.status != ''">
+            and ss.status = #{parm.status}
+        </if>
+        <if test="parm.useStatus != null and parm.useStatus != ''">
+            and ss.use_status = #{parm.useStatus}
+        </if>
+        <if test="parm.stuName != null and parm.stuName != ''">
+            and st.stu_name like concat('%', #{parm.stuName}, '%')
+        </if>
+        <if test="parm.deleted != null">
+            and ss.deleted = #{parm.deleted}
+        </if>
+    </select>
+    <select id="getTotalMonth" resultType="com.itmk.web.wxapi.entity.EchartsItem">
+        SELECT DATE_FORMAT(create_time, '%Y-%m') AS name, COUNT(*) as value
+        FROM select_seat
+        GROUP BY MONTH(create_time)
+        ORDER BY MONTH(create_time) asc
+    </select>
+    <select id="getHotRoom" resultType="com.itmk.web.wxapi.entity.EchartsItem">
+        select ss.room_name as name,count(select_id) as value from select_seat as ss
+        GROUP BY ss.room_name
+        order by value desc
+            limit 10
+    </select>
+    <update id="cleanupCompleted">
+        UPDATE select_seat SET deleted = 1
+        WHERE status IN ('3', '4')
+    </update>
+</mapper>

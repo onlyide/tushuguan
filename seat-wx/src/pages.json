@@ -1,0 +1,177 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+		    "path" : "pages/login/login",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "登录",
+		        "enablePullDownRefresh": false
+		    }
+		    
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		}, {
+			"path": "pages/notice/notice",
+			"style": {
+				"navigationBarTitleText": "公告",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": false
+			}
+
+		}
+        ,{
+            "path" : "pages/lost_find/lost_find",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "失物招领",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/register/register",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "注册",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/index_detail/index_detail",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "座位预约",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/confirm/confirm",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "确定预约",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/order/order",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "我的预约",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/lost_detail/lost_detail",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "失物详情",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/find_detail/find_detail",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "招领详情",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/my_info/my_info",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "我的信息",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/back_out/back_out",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "签到记录",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/update_password/update_password",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "密码修改",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/suggestion/suggestion",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "意见反馈",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/notice_detail/notice_detail",
+            "style" :
+            {
+                "navigationBarTitleText": "公告详情",
+                "enablePullDownRefresh": false
+            }
+        }
+    ],
+	"globalStyle": {
+		// 导航字体颜色，仅支持 black/white
+		"navigationBarTextStyle": "white",
+		//导航全局标题，当页面没有配置的时候生效
+		"navigationBarTitleText": "图书馆座位预约小程序",
+		//导航颜色
+		"navigationBarBackgroundColor": "#6ECEB0"
+	},
+	"tabBar": {
+		"color": "#333333",
+		"selectedColor": "#6ECEB0",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+			"pagePath": "pages/index/index",
+			"iconPath": "static/home.png",
+			"selectedIconPath": "static/home_select.png",
+			"text": "预约"
+		}, 
+		{
+			"pagePath": "pages/lost_find/lost_find",
+			"iconPath": "static/lost.png",
+			"selectedIconPath": "static/lost_select.png",
+			"text": "失物招领"
+		},
+		{
+			"pagePath": "pages/notice/notice",
+			"iconPath": "static/notice.png",
+			"selectedIconPath": "static/notice_select.png",
+			"text": "公告"
+		}, {
+			"pagePath": "pages/mine/mine",
+			"iconPath": "static/mine.png",
+			"selectedIconPath": "static/mine_select.png",
+			"text": "我的"
+		}]
+	}
+}

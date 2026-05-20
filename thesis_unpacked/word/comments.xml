@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="utf-8"?>
+<w:comments xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:comment w:id="0" w:author="jsj70102" w:date="2025-02-24T18:37:00Z" w:initials="j">
+    <w:p w14:paraId="571E7082" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3" w:rsidP="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:eastAsia="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:cs="仿宋_GB2312" w:hint="eastAsia"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:eastAsia="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:cs="仿宋_GB2312" w:hint="eastAsia"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t>3号黑体，单倍行距，居中。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="45CF1CD1" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3" w:rsidP="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="643"/>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:eastAsia="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:cs="仿宋_GB2312" w:hint="eastAsia"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+          <w:highlight w:val="red"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:eastAsia="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:cs="仿宋_GB2312" w:hint="eastAsia"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+          <w:highlight w:val="yellow"/>
+        </w:rPr>
+        <w:t>主标题不超过24字符，注意要和系统中的题目一字不差</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="359165DA" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3" w:rsidP="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="640"/>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:eastAsia="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:cs="仿宋_GB2312" w:hint="eastAsia"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+          <w:highlight w:val="red"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:eastAsia="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:cs="仿宋_GB2312" w:hint="eastAsia"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t>注：按实际调整表格宽度，若题目太长分两行时，两行都要有下横线。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="25FD3390" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="480"/>
+      </w:pPr>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="1" w:author="jsj70102" w:date="2025-02-24T18:38:00Z" w:initials="j">
+    <w:p w14:paraId="7DAFED35" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:eastAsia="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:cs="仿宋_GB2312" w:hint="eastAsia"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t>3号黑体，居中。</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="2" w:author="jsj70102" w:date="2025-02-24T18:29:00Z" w:initials="j">
+    <w:p w14:paraId="612BF88C" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+        <w:rPr>
+          <w:color w:val="FF0000"/>
+          <w:highlight w:val="yellow"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:highlight w:val="yellow"/>
+        </w:rPr>
+        <w:t>时间标注改在这里</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="4" w:author="Administrator" w:date="2023-10-20T19:15:00Z" w:initials="A">
+    <w:p w14:paraId="0721F52A" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>四号，宋体，加粗，居中。</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="5" w:author="Administrator" w:date="2023-10-20T19:20:00Z" w:initials="A">
+    <w:p w14:paraId="3CC6F817" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>与&#x201C;声明&#x201D;空一行，小四，宋体，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>1.5</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>倍行距。</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Segoe UI" w:eastAsia="Segoe UI" w:hAnsi="Segoe UI" w:cs="Segoe UI"/>
+          <w:szCs w:val="24"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t xml:space="preserve">首行缩进 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Segoe UI" w:hAnsi="Segoe UI" w:cs="Segoe UI" w:hint="eastAsia"/>
+          <w:szCs w:val="24"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t>2</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Segoe UI" w:eastAsia="Segoe UI" w:hAnsi="Segoe UI" w:cs="Segoe UI"/>
+          <w:szCs w:val="24"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> 个字符</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>。</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="6" w:author="Administrator" w:date="2023-10-20T19:22:00Z" w:initials="A">
+    <w:p w14:paraId="38286E29" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>与上面内容空一行，小四，宋体，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>1.5</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>倍行距，居中。</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="9" w:author="Administrator" w:date="2023-10-20T19:26:00Z" w:initials="A">
+    <w:p w14:paraId="0216F2A4" w14:textId="77777777" w:rsidR="00A367C3" w:rsidRDefault="00A367C3">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>同上</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="11" w:author="Administrator" w:date="2025-03-06T09:17:00Z" w:initials="A">
+    <w:p w14:paraId="101D6E50" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>&#x201C;关键词：&#x201D;为小四号黑体，段前空一行，左顶格，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>1.5</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>倍行距。</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="10" w:author="钱子浩" w:date="2026-05-07T10:37:00Z" w:initials="">
+    <w:p w14:paraId="541DAC02" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>留</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>3-4</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>个关键词就可以</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="12" w:author="Administrator" w:date="2025-03-06T09:17:00Z" w:initials="A">
+    <w:p w14:paraId="115CA45E" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761" w:rsidP="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>后面的关键词格式为：</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2A1A633F" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761" w:rsidP="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="480"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>小四，宋体</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>/Time New Roman</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>1.5</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>倍行距。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="515E2B19" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761" w:rsidP="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="480"/>
+        <w:rPr>
+          <w:color w:val="FF0000"/>
+          <w:highlight w:val="yellow"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:highlight w:val="yellow"/>
+        </w:rPr>
+        <w:t>3-5</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:highlight w:val="yellow"/>
+        </w:rPr>
+        <w:t>个关键词，其中技术名词不超过</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:highlight w:val="yellow"/>
+        </w:rPr>
+        <w:t>2</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:highlight w:val="yellow"/>
+        </w:rPr>
+        <w:t>个。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="24A8354D" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761" w:rsidP="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="480"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>各关键词</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+        </w:rPr>
+        <w:t>之间</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:lang w:eastAsia="zh-Hans"/>
+        </w:rPr>
+        <w:t>用</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+        </w:rPr>
+        <w:t>中文</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:lang w:eastAsia="zh-Hans"/>
+        </w:rPr>
+        <w:t>分号分开</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>，最后一个关键词</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:lang w:eastAsia="zh-Hans"/>
+        </w:rPr>
+        <w:t>后无</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>标点符号。</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="13" w:author="Administrator" w:date="2023-10-20T19:44:00Z" w:initials="A">
+    <w:p w14:paraId="69B4526A" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761" w:rsidP="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:b/>
+          <w:bCs/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>&#x201C;</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:bCs/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>Keywords</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>:</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>&#x201D;格式：</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>上空一行，顶格。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="45CA96D5" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761" w:rsidP="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="480"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>Times New Roman</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>，小四号，加粗，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>1.5</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>倍行距。</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="14" w:author="Administrator" w:date="2025-03-04T13:38:00Z" w:initials="A">
+    <w:p w14:paraId="0809398E" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761" w:rsidP="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="420"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="aff"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>各关键词格式：</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>Times New Roman</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>，小四，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>1.5</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>倍行距。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="64F1BDB2" w14:textId="77777777" w:rsidR="00DD7761" w:rsidRDefault="00DD7761" w:rsidP="00DD7761">
+      <w:pPr>
+        <w:pStyle w:val="a5"/>
+        <w:ind w:firstLine="480"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+        </w:rPr>
+        <w:t>每个关键词首字母大写，之间</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:lang w:eastAsia="zh-Hans"/>
+        </w:rPr>
+        <w:t>用</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+        </w:rPr>
+        <w:t>英文分</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="FF0000"/>
+          <w:lang w:eastAsia="zh-Hans"/>
+        </w:rPr>
+        <w:t>号和空格分开</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>，最后一个关键词</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:lang w:eastAsia="zh-Hans"/>
+        </w:rPr>
+        <w:t>后无</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>标点符号。</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+</w:comments>

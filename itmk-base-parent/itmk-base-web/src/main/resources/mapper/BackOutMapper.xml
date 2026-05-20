@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.itmk.web.back_out.mapper.BackOutMapper">
+    <select id="getBackList" resultType="com.itmk.web.back_out.entity.BackOut">
+        SELECT *
+        FROM back_out
+        WHERE status IN ( 2, 4)
+        AND stu_id =#{stuId}
+        AND YEAR(order_time) = YEAR(CURDATE())
+        AND MONTH(order_time) = MONTH(CURDATE())
+    </select>
+</mapper>
